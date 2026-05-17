@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeftClick AI — AI Growth Partner for B2B</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'lc-blue':   '#0098f2',
+            'lc-navy':   '#004370',
+            'lc-dark':   '#0f0f0f',
+            'lc-gray':   '#f7fafc',
+            'lc-sub':    '#666666',
+            'lc-muted':  '#8d8d8d',
+            'lc-green':  '#16a34a',
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+  <style>
+    * { -webkit-font-smoothing: antialiased; box-sizing: border-box; }
+    body { background: #f7fafc; font-family: 'Inter', system-ui, sans-serif; color: #0f0f0f; }
+    .card-shadow { box-shadow: 0 2px 16px rgba(0,0,0,0.07); }
+    .card-shadow-lg { box-shadow: 0 8px 40px rgba(0,0,0,0.10); }
+    .dark-panel { background: #141414; border: 1px solid #262626; }
+    .dark-panel-inner { background: #1e1e1e; }
+  </style>
+</head>
+<body>
+
+<!-- ─── NAV ────────────────────────────────────────────────────────────────── -->
+<nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+  <div class="max-w-[1100px] mx-auto px-6 h-[52px] flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2.5 shrink-0">
+      <div class="w-6 h-6 bg-[#0098f2] rounded-[6px] flex items-center justify-center">
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+          <path d="M2 7L5.5 10.5L11 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="font-bold text-[14px] tracking-tight">LeftClick AI</span>
+    </a>
+    <!-- Links -->
+    <div class="hidden md:flex items-center gap-7 text-[13px] text-[#666]">
+      <a href="#services" class="hover:text-black transition-colors">Services</a>
+      <a href="#work" class="hover:text-black transition-colors">Work</a>
+      <a href="#team" class="hover:text-black transition-colors">Team</a>
+      <a href="#process" class="hover:text-black transition-colors">Process</a>
+    </div>
+    <!-- CTA -->
+    <div class="flex items-center gap-4">
+      <a href="https://cal.com/codymclean/30min" class="text-[13px] text-[#666] hover:text-black transition-colors hidden md:block">Log In</a>
+      <a href="https://cal.com/codymclean/30min" class="bg-[#0098f2] hover:bg-[#007acc] text-white text-[13px] font-semibold px-[14px] py-[7px] rounded-[8px] transition-colors">
+        Free Audit →
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── HERO ─────────────────────────────────────────────────────────────────── -->
+<section class="bg-white">
+  <div class="max-w-[1100px] mx-auto px-6 pt-16 pb-0 text-center">
+
+    <!-- Eyebrow -->
+    <div class="inline-flex items-center gap-2 bg-[#0098f215] text-[#0098f2] text-[11px] font-semibold px-3 py-1.5 rounded-full mb-6 tracking-wide uppercase">
+      <span class="w-1.5 h-1.5 rounded-full bg-[#0098f2] inline-block"></span>
+      B2B AI Growth Partner
+    </div>
+
+    <h1 class="text-[50px] md:text-[58px] font-extrabold leading-[1.1] tracking-[-1.5px] text-[#0f0f0f] max-w-[780px] mx-auto mb-5">
+      The definitive AI growth<br>partner for fast-moving<br>
+      <span class="text-[#0098f2]">B2B companies.</span>
+    </h1>
+    <p class="text-[16px] text-[#666] max-w-[480px] mx-auto leading-[1.65] mb-8">
+      We build proprietary AI systems that generate revenue — not just automate tasks.
+      Built by practitioners who've done it since 2019.
+    </p>
+
+    <div class="flex items-center justify-center gap-3 flex-wrap">
+      <a href="https://cal.com/codymclean/30min" class="inline-flex items-center gap-1.5 bg-[#0098f2] hover:bg-[#007acc] text-white text-[14px] font-semibold px-7 py-3.5 rounded-[10px] transition-colors">
+        Book a Free Audit <span>→</span>
+      </a>
+      <a href="#work" class="inline-flex items-center gap-1.5 bg-white border border-gray-200 hover:border-gray-300 text-[#0f0f0f] text-[14px] font-semibold px-7 py-3.5 rounded-[10px] transition-colors">
+        See Our Work
+      </a>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="flex items-center justify-center gap-5 mt-8 text-[12px] text-[#666] flex-wrap">
+      <div class="flex items-center gap-1.5">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="#0098f2"><circle cx="5" cy="5" r="5"/></svg>
+        <span>Revenue generated</span>
+        <span class="font-bold text-[#0f0f0f]">$10M+</span>
+      </div>
+      <div class="w-px h-3 bg-gray-200 hidden sm:block"></div>
+      <div class="flex items-center gap-1.5">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="#16a34a"><circle cx="5" cy="5" r="5"/></svg>
+        <span>Industries served</span>
+        <span class="font-bold text-[#0f0f0f]">20+</span>
+      </div>
+      <div class="w-px h-3 bg-gray-200 hidden sm:block"></div>
+      <div class="flex items-center gap-1.5">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="#6c56fc"><circle cx="5" cy="5" r="5"/></svg>
+        <span>Followers</span>
+        <span class="font-bold text-[#0f0f0f]">1M+</span>
+      </div>
+      <div class="w-px h-3 bg-gray-200 hidden sm:block"></div>
+      <div class="flex items-center gap-1.5">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="#f200ca"><circle cx="5" cy="5" r="5"/></svg>
+        <span>Production AI</span>
+        <span class="font-bold text-[#0f0f0f]">7 yrs</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero visual: floating stats/cards -->
+  <div class="max-w-[1100px] mx-auto px-6 mt-12 pb-10">
+    <div class="relative h-[400px]">
+
+      <!-- Left: dark terminal / AI output card -->
+      <div class="absolute left-0 top-16 w-[265px] rounded-[18px] overflow-hidden card-shadow-lg dark-panel">
+        <div class="bg-[#1a1a1a] px-4 py-2.5 flex items-center gap-1.5 border-b border-[#2a2a2a]">
+          <div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+          <span class="text-[10px] text-[#555] ml-2 font-mono">ai_pipeline.py</span>
+        </div>
+        <div class="p-4 font-mono text-[11px] leading-relaxed">
+          <div class="text-[#555] mb-1"># LeftClick AI System</div>
+          <div class="text-[#0098f2]">→ <span class="text-[#27c93f]">Leads qualified</span> <span class="text-white">847</span></div>
+          <div class="text-[#0098f2]">→ <span class="text-[#27c93f]">Demos booked</span> <span class="text-white">124</span></div>
+          <div class="text-[#0098f2]">→ <span class="text-[#27c93f]">Revenue added</span> <span class="text-white">$214k</span></div>
+          <div class="text-[#555] mt-2 text-[10px]">30-day report ↑ 38%</div>
+        </div>
+      </div>
+
+      <!-- Center: main card -->
+      <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 bg-white rounded-[18px] card-shadow-lg w-[300px] p-5 z-10">
+        <div class="text-[10px] font-semibold text-[#8d8d8d] uppercase tracking-widest mb-3">Client Dashboard</div>
+        <!-- Client 1 -->
+        <div class="flex items-center justify-between py-2.5 border-b border-gray-100">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-[8px] bg-[#0098f215] flex items-center justify-center text-[11px] font-bold text-[#0098f2]">1S</div>
+            <div>
+              <div class="text-[12px] font-semibold">1SecondCopy</div>
+              <div class="text-[10px] text-[#8d8d8d]">Content automation</div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-[12px] font-bold text-[#16a34a]">$90K/mo</div>
+            <div class="text-[10px] text-[#8d8d8d]">2 operators</div>
+          </div>
+        </div>
+        <!-- Client 2 -->
+        <div class="flex items-center justify-between py-2.5 border-b border-gray-100">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-[8px] bg-[#16a34a15] flex items-center justify-center text-[11px] font-bold text-[#16a34a]">DM</div>
+            <div>
+              <div class="text-[12px] font-semibold">Dental Media Corp</div>
+              <div class="text-[10px] text-[#8d8d8d]">Lead gen pipeline</div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-[12px] font-bold text-[#16a34a]">$2M/yr</div>
+            <div class="text-[10px] text-[#8d8d8d]">scaled ↑</div>
+          </div>
+        </div>
+        <!-- Client 3 -->
+        <div class="flex items-center justify-between pt-2.5">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-[8px] bg-[#6c56fc15] flex items-center justify-center text-[11px] font-bold text-[#6c56fc]">XW</div>
+            <div>
+              <div class="text-[12px] font-semibold">XWECAN</div>
+              <div class="text-[10px] text-[#8d8d8d]">Forbes · WSJ · BBC</div>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-[10px] font-medium text-[#6c56fc] bg-[#6c56fc15] px-2 py-0.5 rounded-full">Featured</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top-right: notification -->
+      <div class="absolute right-[160px] top-0 bg-white rounded-[12px] card-shadow p-3 w-[185px]">
+        <div class="text-[11px] font-semibold mb-0.5">New deal closed 🚀</div>
+        <div class="text-[10px] text-[#666]">$47K engagement — 1SecondCopy</div>
+      </div>
+
+      <!-- Bottom-right: ROI card -->
+      <div class="absolute right-0 bottom-20 bg-white rounded-[18px] card-shadow-lg w-[170px] p-4">
+        <div class="text-[10px] text-[#8d8d8d] mb-1">Avg. client ROI</div>
+        <div class="text-[28px] font-extrabold leading-none text-[#0f0f0f]">8.4×</div>
+        <div class="text-[11px] text-[#16a34a] mt-2 font-semibold">↑ vs. baseline</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── LOGOS / AS SEEN IN ──────────────────────────────────────────────────── -->
+<section class="bg-white border-t border-gray-100">
+  <div class="max-w-[1100px] mx-auto px-6 py-8">
+    <p class="text-center text-[11px] text-[#8d8d8d] mb-6 font-medium tracking-[0.1em] uppercase">As seen in &amp; trusted by</p>
+    <div class="flex flex-wrap items-center justify-center gap-10">
+      <span class="text-[15px] font-black text-[#bcc5d0] tracking-tight italic">Forbes</span>
+      <span class="text-[15px] font-black text-[#bcc5d0] tracking-tight">Wall Street Journal</span>
+      <span class="text-[15px] font-black text-[#bcc5d0] tracking-tight italic">Fortune</span>
+      <span class="text-[15px] font-black text-[#bcc5d0] tracking-tight">BBC</span>
+      <span class="text-[15px] font-black text-[#bcc5d0] tracking-tight">400K on YouTube</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── DARK STATS BANNER ──────────────────────────────────────────────────── -->
+<section class="bg-[#0f0f0f] py-16">
+  <div class="max-w-[1100px] mx-auto px-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <div class="text-[42px] font-extrabold text-white tracking-tight leading-none mb-2">$10M+</div>
+        <div class="text-[13px] text-[#555]">Revenue generated for clients</div>
+      </div>
+      <div>
+        <div class="text-[42px] font-extrabold text-white tracking-tight leading-none mb-2">20+</div>
+        <div class="text-[13px] text-[#555]">Industries served</div>
+      </div>
+      <div>
+        <div class="text-[42px] font-extrabold text-white tracking-tight leading-none mb-2">1M+</div>
+        <div class="text-[13px] text-[#555]">Combined followers</div>
+      </div>
+      <div>
+        <div class="text-[42px] font-extrabold text-white tracking-tight leading-none mb-2">2019</div>
+        <div class="text-[13px] text-[#555]">Building with AI since</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY LEFTCLICK ──────────────────────────────────────────────────────── -->
+<section class="max-w-[1100px] mx-auto px-6 py-20">
+  <h2 class="text-[34px] font-bold text-center leading-[1.25] mb-3 tracking-tight">
+    We build AI systems that<br>actually move the needle
+  </h2>
+  <p class="text-center text-[14px] text-[#666] max-w-[460px] mx-auto mb-14 leading-[1.7]">
+    Most agencies sell dashboards and reports. We ship production AI that generates revenue, qualifies leads, and scales without headcount.
+  </p>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#0098f215] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 12L6 8l3 3 5-7" stroke="#0098f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Revenue-first AI</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">Every system we build is tied to a revenue metric. Not impressions, not efficiency — actual dollars.</p>
+    </div>
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#16a34a15] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v4l3 3" stroke="#16a34a" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="9" r="6" stroke="#16a34a" stroke-width="1.4"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Fast deployment</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">Fixed-price proposals, clear timelines, and systems that are live — not in "pilot" — within weeks.</p>
+    </div>
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#6c56fc15] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="5" height="5" rx="1.5" stroke="#6c56fc" stroke-width="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.5" stroke="#6c56fc" stroke-width="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.5" stroke="#6c56fc" stroke-width="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.5" stroke="#6c56fc" stroke-width="1.4"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Proprietary systems</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">No off-the-shelf tools. Custom pipelines built for your specific funnel, audience, and growth stage.</p>
+    </div>
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#f200ca15] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L10 6H14L11 9L12.5 13L8 10.5L3.5 13L5 9L2 6H6L8 2Z" stroke="#f200ca" stroke-width="1.3" stroke-linejoin="round"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Pre-ChatGPT expertise</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">We've been building production AI since 2019 — before the hype cycle. That experience shows in the output.</p>
+    </div>
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#0098f215] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="5" cy="5" r="2.5" stroke="#0098f2" stroke-width="1.4"/><circle cx="11" cy="11" r="2.5" stroke="#0098f2" stroke-width="1.4"/><path d="M7.5 5H12a1 1 0 011 1v2M8.5 11H4a1 1 0 01-1-1V8" stroke="#0098f2" stroke-width="1.3"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Full-stack delivery</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">Strategy, build, and deployment — under one roof. No agency hand-offs, no scope creep.</p>
+    </div>
+    <div class="bg-white rounded-[16px] p-5 border border-gray-100">
+      <div class="w-8 h-8 bg-[#16a34a15] rounded-[10px] flex items-center justify-center mb-3">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 11L6 7L9 10L14 4" stroke="#16a34a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3 class="font-semibold text-[13px] mb-1.5">Proven at scale</h3>
+      <p class="text-[12px] text-[#666] leading-[1.65]">Clients include 200+ businesses across healthcare, SaaS, e-commerce, and government sectors.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROCESS ───────────────────────────────────────────────────────────────── -->
+<section id="process" class="max-w-[1100px] mx-auto px-6 py-16">
+  <h2 class="text-[34px] font-bold leading-[1.25] mb-2 tracking-tight">
+    From audit to revenue<br>in four steps
+  </h2>
+  <p class="text-[14px] text-[#666] mb-12 max-w-[440px] leading-[1.7]">
+    No lengthy discovery phases. No vague deliverables. We move fast and keep you in control the whole way.
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <!-- Step 1 -->
+    <div class="bg-white rounded-[16px] border border-gray-100 p-6 flex gap-4">
+      <div class="w-9 h-9 bg-[#0098f2] text-white rounded-[10px] flex items-center justify-center text-[14px] font-bold shrink-0">1</div>
+      <div>
+        <h3 class="font-semibold text-[14px] mb-1.5">Free 30-min funnel audit</h3>
+        <p class="text-[12px] text-[#666] leading-[1.7]">We analyze your current acquisition funnel and identify exactly where AI can have the highest-leverage impact — no strings attached.</p>
+      </div>
+    </div>
+    <!-- Step 2 -->
+    <div class="bg-white rounded-[16px] border border-gray-100 p-6 flex gap-4">
+      <div class="w-9 h-9 bg-[#0f0f0f] text-white rounded-[10px] flex items-center justify-center text-[14px] font-bold shrink-0">2</div>
+      <div>
+        <h3 class="font-semibold text-[14px] mb-1.5">Fixed-price proposal</h3>
+        <p class="text-[12px] text-[#666] leading-[1.7]">You get a scoped proposal with a clear price, timeline, and expected outcome. Engagements start at ~$5K; most fall in the $10K–$50K range.</p>
+      </div>
+    </div>
+    <!-- Step 3 -->
+    <div class="bg-white rounded-[16px] border border-gray-100 p-6 flex gap-4">
+      <div class="w-9 h-9 bg-[#0f0f0f] text-white rounded-[10px] flex items-center justify-center text-[14px] font-bold shrink-0">3</div>
+      <div>
+        <h3 class="font-semibold text-[14px] mb-1.5">Build &amp; deploy</h3>
+        <p class="text-[12px] text-[#666] leading-[1.7]">Our team builds your custom AI systems — lead qualification, content pipelines, outbound automation — and ships them to production.</p>
+      </div>
+    </div>
+    <!-- Step 4 -->
+    <div class="bg-[#0098f2] rounded-[16px] p-6 flex gap-4 text-white">
+      <div class="w-9 h-9 bg-white/20 text-white rounded-[10px] flex items-center justify-center text-[14px] font-bold shrink-0">4</div>
+      <div>
+        <h3 class="font-semibold text-[14px] mb-1.5">Optional ongoing retainer</h3>
+        <p class="text-[12px] text-white/75 leading-[1.7]">Many clients stay on retainer to continuously optimize, expand, and deploy new systems as their business grows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CLIENT RESULTS ────────────────────────────────────────────────────────── -->
+<section id="work" class="max-w-[1100px] mx-auto px-6 py-16">
+  <h2 class="text-[34px] font-bold leading-[1.25] mb-2 tracking-tight">
+    Results that speak<br>for themselves
+  </h2>
+  <p class="text-[14px] text-[#666] mb-12 max-w-[440px] leading-[1.7]">
+    We measure success by one thing: the revenue and growth impact our AI systems create for clients.
+  </p>
+
+  <!-- Case study 1 -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center mb-16">
+    <div>
+      <div class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#0098f2] mb-3 flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-[#0098f2]"></span>Case Study 01
+      </div>
+      <h3 class="text-[26px] font-bold mb-4 leading-[1.3] tracking-tight">$90K/month with 2 operators — 1SecondCopy</h3>
+      <p class="text-[13px] text-[#666] leading-[1.7] mb-5">
+        1SecondCopy needed to scale a content production business without hiring. We built an end-to-end AI content pipeline that qualified leads, produced deliverables, and managed client communication — all with just two human operators.
+      </p>
+      <div class="flex gap-4">
+        <div class="bg-[#0098f215] rounded-[12px] px-4 py-3">
+          <div class="text-[20px] font-extrabold text-[#0098f2] leading-none">$90K</div>
+          <div class="text-[11px] text-[#666] mt-0.5">monthly recurring</div>
+        </div>
+        <div class="bg-[#16a34a15] rounded-[12px] px-4 py-3">
+          <div class="text-[20px] font-extrabold text-[#16a34a] leading-none">2</div>
+          <div class="text-[11px] text-[#666] mt-0.5">total operators</div>
+        </div>
+      </div>
+    </div>
+    <!-- Dark mockup -->
+    <div class="rounded-[18px] overflow-hidden card-shadow-lg dark-panel">
+      <div class="bg-[#1a1a1a] px-4 py-2.5 flex items-center gap-1.5 border-b border-[#2a2a2a]">
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+        <span class="text-[10px] text-[#555] ml-2">1SecondCopy · Content Pipeline</span>
+      </div>
+      <div class="dark-panel-inner p-5">
+        <div class="text-[10px] text-[#555] font-medium uppercase tracking-widest mb-4">Monthly Output</div>
+        <div class="space-y-3">
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Articles produced</span>
+            <span class="text-[12px] font-bold text-[#0098f2]">1,240</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Leads qualified</span>
+            <span class="text-[12px] font-bold text-[#27c93f]">380</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Human hours saved</span>
+            <span class="text-[12px] font-bold text-[#6c56fc]">920 hrs</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#0098f215] border border-[#0098f230] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-semibold">Monthly revenue</span>
+            <span class="text-[13px] font-extrabold text-[#0098f2]">$90,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case study 2 -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center mb-16">
+    <!-- Dark mockup -->
+    <div class="rounded-[18px] overflow-hidden card-shadow-lg dark-panel order-last md:order-first">
+      <div class="bg-[#1a1a1a] px-4 py-2.5 flex items-center gap-1.5 border-b border-[#2a2a2a]">
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+        <span class="text-[10px] text-[#555] ml-2">Dental Media Corp · Lead Pipeline</span>
+      </div>
+      <div class="dark-panel-inner p-5">
+        <div class="text-[10px] text-[#555] font-medium uppercase tracking-widest mb-4">Growth Metrics</div>
+        <div class="space-y-3">
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Annual revenue</span>
+            <span class="text-[12px] font-bold text-[#27c93f]">$2,000,000</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Lead response time</span>
+            <span class="text-[12px] font-bold text-[#0098f2]">&lt; 90 sec</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-medium">Conversion lift</span>
+            <span class="text-[12px] font-bold text-[#6c56fc]">+68%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#16a34a] mb-3 flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-[#16a34a]"></span>Case Study 02
+      </div>
+      <h3 class="text-[26px] font-bold mb-4 leading-[1.3] tracking-tight">Scaled to $2M/yr — Dental Media Corp</h3>
+      <p class="text-[13px] text-[#666] leading-[1.7] mb-5">
+        Dental Media Corp had a lead generation problem — too many leads, not enough follow-up capacity. We built an AI lead qualification and nurturing pipeline that responded to new inquiries in under 90 seconds, 24/7.
+      </p>
+      <div class="flex gap-4">
+        <div class="bg-[#16a34a15] rounded-[12px] px-4 py-3">
+          <div class="text-[20px] font-extrabold text-[#16a34a] leading-none">$2M</div>
+          <div class="text-[11px] text-[#666] mt-0.5">annual revenue</div>
+        </div>
+        <div class="bg-[#0098f215] rounded-[12px] px-4 py-3">
+          <div class="text-[20px] font-extrabold text-[#0098f2] leading-none">+68%</div>
+          <div class="text-[11px] text-[#666] mt-0.5">conversion lift</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case study 3 -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <div>
+      <div class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#6c56fc] mb-3 flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-[#6c56fc]"></span>Case Study 03
+      </div>
+      <h3 class="text-[26px] font-bold mb-4 leading-[1.3] tracking-tight">Forbes, WSJ, BBC coverage — XWECAN</h3>
+      <p class="text-[13px] text-[#666] leading-[1.7] mb-5">
+        XWECAN needed a PR and content strategy that could break through to top-tier media outlets. We deployed an AI-powered thought leadership and content amplification system that landed coverage in Forbes, Wall Street Journal, Fortune, and BBC.
+      </p>
+      <div class="flex gap-3 flex-wrap">
+        <span class="bg-[#6c56fc15] text-[#6c56fc] text-[11px] font-semibold px-3 py-1.5 rounded-full">Forbes</span>
+        <span class="bg-[#6c56fc15] text-[#6c56fc] text-[11px] font-semibold px-3 py-1.5 rounded-full">Wall Street Journal</span>
+        <span class="bg-[#6c56fc15] text-[#6c56fc] text-[11px] font-semibold px-3 py-1.5 rounded-full">Fortune</span>
+        <span class="bg-[#6c56fc15] text-[#6c56fc] text-[11px] font-semibold px-3 py-1.5 rounded-full">BBC</span>
+      </div>
+    </div>
+    <!-- Dark mockup -->
+    <div class="rounded-[18px] overflow-hidden card-shadow-lg dark-panel">
+      <div class="bg-[#1a1a1a] px-4 py-2.5 flex items-center gap-1.5 border-b border-[#2a2a2a]">
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+        <span class="text-[10px] text-[#555] ml-2">XWECAN · Media Coverage</span>
+      </div>
+      <div class="dark-panel-inner p-5">
+        <div class="text-[10px] text-[#555] font-medium uppercase tracking-widest mb-4">Press Placements</div>
+        <div class="space-y-2.5">
+          <div class="flex items-center gap-3 bg-[#141414] rounded-[10px] px-3 py-2.5">
+            <div class="w-6 h-6 bg-[#6c56fc20] rounded-[6px] flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 5l3 3L9 2" stroke="#6c56fc" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="text-[12px] text-white font-medium">Forbes — AI in B2B feature</span>
+          </div>
+          <div class="flex items-center gap-3 bg-[#141414] rounded-[10px] px-3 py-2.5">
+            <div class="w-6 h-6 bg-[#6c56fc20] rounded-[6px] flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 5l3 3L9 2" stroke="#6c56fc" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="text-[12px] text-white font-medium">Wall Street Journal</span>
+          </div>
+          <div class="flex items-center gap-3 bg-[#141414] rounded-[10px] px-3 py-2.5">
+            <div class="w-6 h-6 bg-[#6c56fc20] rounded-[6px] flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 5l3 3L9 2" stroke="#6c56fc" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="text-[12px] text-white font-medium">Fortune + BBC coverage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TEAM ───────────────────────────────────────────────────────────────────── -->
+<section id="team" class="bg-[#0f0f0f] py-20">
+  <div class="max-w-[1100px] mx-auto px-6">
+    <h2 class="text-[34px] font-bold text-white text-center leading-[1.25] mb-3 tracking-tight">
+      Built by practitioners,<br>not consultants
+    </h2>
+    <p class="text-center text-[14px] text-[#555] max-w-[440px] mx-auto mb-14 leading-[1.7]">
+      Every person on our team has shipped production AI. No theorists — only people who've done it.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <!-- Nick -->
+      <div class="bg-[#141414] border border-[#222] rounded-[18px] p-6">
+        <div class="w-14 h-14 rounded-[14px] overflow-hidden mb-4 bg-[#1e1e1e]">
+          <img src="https://placehold.co/112x112/1e1e1e/0098f2?text=NS" alt="Nick Saraev" class="w-full h-full object-cover"/>
+        </div>
+        <div class="text-[16px] font-bold text-white mb-0.5">Nick Saraev</div>
+        <div class="text-[12px] text-[#0098f2] font-medium mb-3">CEO &amp; Talent</div>
+        <p class="text-[12px] text-[#555] leading-[1.7] mb-4">
+          Runs a 400K-subscriber YouTube channel and Maker School — the #1 AI community on Skool. Building AI in production since 2019.
+        </p>
+        <div class="flex gap-2">
+          <span class="text-[10px] bg-[#0098f215] text-[#0098f2] px-2 py-1 rounded-full font-medium">YouTube 400K</span>
+          <span class="text-[10px] bg-[#1e1e1e] text-[#555] px-2 py-1 rounded-full font-medium">Since 2019</span>
+        </div>
+      </div>
+
+      <!-- Cody -->
+      <div class="bg-[#141414] border border-[#222] rounded-[18px] p-6">
+        <div class="w-14 h-14 rounded-[14px] overflow-hidden mb-4 bg-[#1e1e1e]">
+          <img src="https://placehold.co/112x112/1e1e1e/16a34a?text=CM" alt="Cody McLean" class="w-full h-full object-cover"/>
+        </div>
+        <div class="text-[16px] font-bold text-white mb-0.5">Cody McLean</div>
+        <div class="text-[12px] text-[#16a34a] font-medium mb-3">Head of AI Solutions</div>
+        <p class="text-[12px] text-[#555] leading-[1.7] mb-4">
+          8 years leading Hill &amp; Foster. Built software for 200+ clients including Lululemon and the Government of California.
+        </p>
+        <div class="flex gap-2 flex-wrap">
+          <span class="text-[10px] bg-[#16a34a15] text-[#16a34a] px-2 py-1 rounded-full font-medium">200+ clients</span>
+          <span class="text-[10px] bg-[#1e1e1e] text-[#555] px-2 py-1 rounded-full font-medium">8 yrs exp</span>
+        </div>
+      </div>
+
+      <!-- George -->
+      <div class="bg-[#141414] border border-[#222] rounded-[18px] p-6">
+        <div class="w-14 h-14 rounded-[14px] overflow-hidden mb-4 bg-[#1e1e1e]">
+          <img src="https://placehold.co/112x112/1e1e1e/6c56fc?text=GD" alt="George Dinu" class="w-full h-full object-cover"/>
+        </div>
+        <div class="text-[16px] font-bold text-white mb-0.5">George Dinu</div>
+        <div class="text-[12px] text-[#6c56fc] font-medium mb-3">Head of Delivery</div>
+        <p class="text-[12px] text-[#555] leading-[1.7] mb-4">
+          Specializes in backend systems, automation pipelines, and AI infrastructure. Ensures every system we ship runs in production without breaking.
+        </p>
+        <div class="flex gap-2">
+          <span class="text-[10px] bg-[#6c56fc15] text-[#6c56fc] px-2 py-1 rounded-full font-medium">AI Infra</span>
+          <span class="text-[10px] bg-[#1e1e1e] text-[#555] px-2 py-1 rounded-full font-medium">Backend</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NICK'S REACH ──────────────────────────────────────────────────────────── -->
+<section class="max-w-[1100px] mx-auto px-6 py-20">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <div>
+      <div class="text-[#fbbf24] text-[14px] mb-3">★★★★★</div>
+      <h2 class="text-[30px] font-bold leading-[1.3] mb-4 tracking-tight">
+        1.5M+ views on the Claude Code course alone. 20M+ cross-platform.
+      </h2>
+      <p class="text-[13px] text-[#666] leading-[1.7] mb-3">
+        Nick's content has become the go-to resource for developers and founders wanting to understand how to build with AI in production — not just toy demos.
+      </p>
+      <p class="text-[13px] text-[#666] leading-[1.7]">
+        Maker School, his community on Skool, is the #1 ranked AI community on the platform — bringing together builders, founders, and AI practitioners.
+      </p>
+      <div class="flex gap-4 mt-6">
+        <a href="https://youtube.com/@nicksaraev" class="flex items-center gap-2 text-[12px] font-semibold text-[#666] hover:text-black">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 0C3.13 0 0 3.13 0 7s3.13 7 7 7 7-3.13 7-7-3.13-7-7-7zm2.8 7.28l-4 2.5c-.35.22-.8-.04-.8-.45V4.67c0-.41.45-.67.8-.45l4 2.5c.33.2.33.69 0 .9v-.34z"/></svg>
+          YouTube @nicksaraev
+        </a>
+        <a href="https://skool.com/makerschool" class="flex items-center gap-2 text-[12px] font-semibold text-[#666] hover:text-black">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M7 1L8.5 5H13L9.5 7.5L11 12L7 9.5L3 12L4.5 7.5L1 5H5.5L7 1Z"/></svg>
+          Maker School on Skool
+        </a>
+      </div>
+    </div>
+    <!-- Dark stats card -->
+    <div class="rounded-[18px] overflow-hidden card-shadow-lg dark-panel">
+      <div class="bg-[#1a1a1a] px-4 py-2.5 flex items-center gap-1.5 border-b border-[#2a2a2a]">
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ff5f56]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]"></div>
+        <div class="w-2.5 h-2.5 rounded-full bg-[#27c93f]"></div>
+        <span class="text-[10px] text-[#555] ml-2">Nick Saraev · Reach</span>
+      </div>
+      <div class="dark-panel-inner p-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-6 h-6 bg-[#ff000020] rounded-[6px] flex items-center justify-center">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="#ff4444"><path d="M5 0C2.24 0 0 2.24 0 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm2 5.2l-2.86 1.78c-.25.16-.57-.03-.57-.32V3.34c0-.29.32-.48.57-.32L7 4.8c.23.14.23.49 0 .63v-.23z"/></svg>
+              </div>
+              <span class="text-[12px] text-white">YouTube</span>
+            </div>
+            <span class="text-[12px] font-bold text-[#0098f2]">400K subscribers</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-6 h-6 bg-[#6c56fc20] rounded-[6px] flex items-center justify-center">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="#6c56fc"><path d="M5 1L6.1 3.8H9L6.7 5.5L7.5 8.5L5 6.9L2.5 8.5L3.3 5.5L1 3.8H3.9L5 1Z"/></svg>
+              </div>
+              <span class="text-[12px] text-white">Maker School</span>
+            </div>
+            <span class="text-[12px] font-bold text-[#6c56fc]">#1 AI on Skool</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#141414] rounded-[10px] px-3 py-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-6 h-6 bg-[#0098f220] rounded-[6px] flex items-center justify-center">
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="#0098f2"><circle cx="5" cy="5" r="4"/></svg>
+              </div>
+              <span class="text-[12px] text-white">Cross-platform</span>
+            </div>
+            <span class="text-[12px] font-bold text-[#27c93f]">20M+ views</span>
+          </div>
+          <div class="flex items-center justify-between bg-[#0098f215] border border-[#0098f230] rounded-[10px] px-3 py-3">
+            <span class="text-[12px] text-white font-semibold">Total reach</span>
+            <span class="text-[13px] font-extrabold text-[#0098f2]">1M+ followers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BOOK A CALL CTA ───────────────────────────────────────────────────────── -->
+<section class="bg-[#0f0f0f] py-20">
+  <div class="max-w-[700px] mx-auto px-6 text-center">
+    <div class="text-[#fbbf24] text-[16px] mb-5">★★★★★</div>
+    <h2 class="text-[36px] font-extrabold text-white leading-[1.2] mb-4 tracking-tight">
+      Ready to build AI that<br>actually generates revenue?
+    </h2>
+    <p class="text-[14px] text-[#555] max-w-[400px] mx-auto mb-8 leading-[1.7]">
+      Book a free 30-minute funnel audit. We'll identify your highest-leverage AI opportunities — no pitch, no pressure.
+    </p>
+    <div class="flex items-center justify-center gap-3 flex-wrap">
+      <a href="https://cal.com/codymclean/30min" class="inline-flex items-center gap-2 bg-[#0098f2] hover:bg-[#007acc] text-white text-[14px] font-bold px-8 py-3.5 rounded-[10px] transition-colors">
+        Book Free Audit <span>→</span>
+      </a>
+      <a href="https://skool.com/makerschool" class="inline-flex items-center gap-2 bg-[#1e1e1e] hover:bg-[#2a2a2a] text-white text-[14px] font-semibold px-8 py-3.5 rounded-[10px] transition-colors border border-[#333]">
+        Join Maker School
+      </a>
+    </div>
+    <p class="text-[12px] text-[#444] mt-5">Engagements from $5K · Typical range $10K–$50K · Free audit, no commitment</p>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────────────────────────────────────── -->
+<footer class="bg-[#0a0a0a] border-t border-[#1a1a1a]">
+  <div class="max-w-[1100px] mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-2.5">
+      <div class="w-5 h-5 bg-[#0098f2] rounded-[5px] flex items-center justify-center">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <span class="font-bold text-[13px] text-white tracking-tight">LeftClick AI</span>
+    </div>
+    <div class="flex items-center gap-6 text-[12px] text-[#444]">
+      <a href="https://youtube.com/@nicksaraev" class="hover:text-white transition-colors">YouTube</a>
+      <a href="https://instagram.com/nicksaraev" class="hover:text-white transition-colors">Instagram</a>
+      <a href="https://linkedin.com/in/nicksaraev" class="hover:text-white transition-colors">LinkedIn</a>
+      <a href="https://x.com/nicksaraev" class="hover:text-white transition-colors">X / Twitter</a>
+      <a href="https://skool.com/makerschool" class="hover:text-white transition-colors">Maker School</a>
+    </div>
+    <div class="text-[11px] text-[#333]">© 2024 LeftClick Inc. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
